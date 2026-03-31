@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Georgia", "Times New Roman", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black antialiased;
+    -webkit-font-smoothing: grayscale;
+  }
+  
+  /* Disable animations for e-ink */
+  * {
+    transition: none !important;
+    animation-duration: 0s !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .animate-spin {
+    animation: spin 2s linear infinite !important;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+}
+
+/* E-ink specific contrast */
+.prose {
+  @apply text-black;
+}
+
+button:active {
+  @apply bg-black text-white;
+}

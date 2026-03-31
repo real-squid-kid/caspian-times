@@ -1,0 +1,11 @@
+{
+  "appId": "com.caspiantimes.app",
+  "appName": "The Caspian Times",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
